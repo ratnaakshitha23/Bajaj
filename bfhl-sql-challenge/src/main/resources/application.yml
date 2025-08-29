@@ -1,0 +1,17 @@
+app:
+  candidate:
+    name: "John Doe"
+    regNo: "REG12347"
+    email: "john@example.com"
+  
+  auth:
+    bearer-prefix: false
+
+endpoints:
+  generate: "https://bfhldevapigw.healthrx.co.in/hiring/generateWebhook/JAVA"
+
+  fallbackSubmit: "https://bfhldevapigw.healthrx.co.in/hiring/testWebhook/JAVA"
+
+spring:
+  main:
+    web-application-type: none  
